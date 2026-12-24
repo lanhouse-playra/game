@@ -10,12 +10,14 @@ OpenRA.Game/Game.cs
 OpenRA.Game/GameRules/Ruleset.cs
 OpenRA.Game/LocalPlayerProfile.cs
 OpenRA.Game/ManagedRsa.cs
+OpenRA.Game/Map/Map.cs
 OpenRA.Game/Map/MapCache.cs
 OpenRA.Game/Map/MapDirectoryTracker.cs
 OpenRA.Game/Map/MapPreview.cs
 OpenRA.Game/Network/Connection.Browser.cs
 OpenRA.Game/Network/Connection.cs
 OpenRA.Game/Network/ConnectionTarget.cs
+OpenRA.Game/Network/OrderManager.cs
 OpenRA.Game/ObjectCreator.cs
 OpenRA.Game/Scripting/ScriptTypes.cs
 OpenRA.Game/Server/Connection.cs
@@ -24,6 +26,7 @@ OpenRA.Game/Server/Server.cs
 OpenRA.Game/Settings.cs
 OpenRA.Game/Support/HttpClientFactory.cs
 OpenRA.Game/Support/Log.cs
+OpenRA.Mods.Common/MapGenerator/Terraformer.cs
 OpenRA.Mods.Common/MasterServerJson.cs
 OpenRA.Mods.Common/Widgets/Logic/BrowserUnavailable.cs
 OpenRA.Mods.Common/Widgets/Logic/Ingame/IngameMenuLogic.cs

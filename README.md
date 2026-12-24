@@ -79,8 +79,9 @@ PLAYRA_TARGET=lanhouse PLAYRA_AOT=1 ./build-web.sh   # the build that runs on pl
 
 An official build (the default) needs a clean git checkout based on the tag `playtest-20261026` and compiles a
 `git archive` of `HEAD`, never the working tree. The branch is based on upstream's release branch `prep-2610`, which
-adds upstream's own fixes after the tag without changing the mod data (`UPSTREAM_PREP` in `build-web.sh`), so builds
-keep the tag's version. `PLAYRA_DEV=1` builds the working tree with a development version that no public server
+adds upstream's own fixes after the tag without changing the mod data (`UPSTREAM_PREP` in `build-web.sh`), plus two
+later fixes cherry-picked from that branch that change neither the mod data nor the simulation, so builds keep the
+tag's version. `PLAYRA_DEV=1` builds the working tree with a development version that no public server
 accepts. `PLAYRA_TARGET=<name>` reads `OpenRA.Web/hosting/<name>.env` (relay address, content
 source, page title, start screen); copy `lanhouse.env` to host your own. The header of `build-web.sh` documents every
 variable. AOT compiles one assembly at a time by default, which fits in about 6 GB of memory; an AOT build takes
